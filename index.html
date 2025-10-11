@@ -4,98 +4,226 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luis Bahamondes - Desarrollador & Diseñador Web</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos personalizados -->
     <link rel="stylesheet" href="styles.css">
+
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3ELB%3C/text%3E%3C/svg%3E">
 </head>
 <body>
-    <div class="container">
-        <div class="card">
-            <!-- Sección de Encabezado -->
-            <div class="header">
-                <div class="avatar">
-                    <div class="avatar-image">
-                        <img src="img/logo principal.jpg" alt="Logo Principal" class="main-logo">
+    <div class="container-fluid">
+        <div class="container">
+            <div class="card shadow-lg border-0 rounded-4">
+                <!-- Sección de Encabezado -->
+                <div class="header-section bg-gradient-primary text-white text-center py-5 px-4">
+                    <div class="position-relative d-inline-block mb-4">
+                        <div class="avatar-wrapper">
+                            <img src="img/logo principal.jpg" alt="Logo Principal" class="avatar-img rounded-circle border-4 border-white shadow-sm">
+                        </div>
+                    </div>
+                    <h1 class="display-4 fw-bold mb-3">Luis Bahamondes</h1>
+                    <p class="lead mb-3">Desarrollador & Diseñador Web</p>
+                    <div class="specialty-badge bg-white bg-opacity-25 px-3 py-2 rounded-pill d-inline-block">
+                        <span class="fw-semibold">Creador de contenido Web</span>
                     </div>
                 </div>
-                <h1 data-text="Luis Bahamondes">Luis Bahamondes</h1>
-                <p class="subtitle" data-text="Desarrollador & Diseñador Web">Desarrollador & Diseñador Web</p>
-                <div class="specialty">Creador de contenido Web</div>
-            </div>
 
-            <!-- Sección Sobre Mí -->
-            <div class="about-section">
-                <h3>Sobre mi</h3>
-                <p class="about-text">
-                    Soy un desarrollador web enfocado en la creación de páginas web modernas y menús digitales para negocios. También me encargo del mantenimiento y las actualizaciones, garantizando que cada sitio se mantenga funcional, atractivo y adaptado a las necesidades de cada cliente.
-                </p>
-            </div>
-
-            <!-- Sección de Servicios -->
-            <div class="services-section">
-                <h3>Servicios Profesionales</h3>
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">🌐</div>
-                        <h4>Páginas Web</h4>
-                        <p>Sitios web responsive y modernos</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">📱</div>
-                        <h4>Menús Digitales</h4>
-                        <p>Soluciones QR para restaurantes</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">🔧</div>
-                        <h4>Mantenimiento</h4>
-                        <p>Soporte técnico y actualizaciones</p>
-                    </div>
-                    <div class="service-card">
-                        <div class="service-icon">🎨</div>
-                        <h4>Diseño Web</h4>
-                        <p>Interfaces atractivas y funcionales</p>
+                <!-- Sección Sobre Mí -->
+                <div class="about-section p-5">
+                    <div class="row">
+                        <div class="col-12">
+                            <h3 class="section-title mb-4">Sobre mí</h3>
+                            <p class="about-text lead text-muted">
+                                Soy un desarrollador web enfocado en la creación de páginas web modernas y menús digitales para negocios. También me encargo del mantenimiento y las actualizaciones, garantizando que cada sitio se mantenga funcional, atractivo y adaptado a las necesidades de cada cliente.
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Sección de Contacto -->
-            <div class="contact-section">
-                <h3>Contacto</h3>
-                <div class="contact-grid">
-                    <div class="contact-item">
-                        <a href="https://wa.me/56926257862" target="_blank" class="email-link">
-                            <div class="contact-icon email-icon">
-                                <img src="img/logo watsap.png" alt="WhatsApp" class="whatsapp-logo">
-                            </div>
-                            <div class="contact-info">
-                                <strong>WhatsApp</strong>
-                                <span>+56 9 26257862</span>
-                            </div>
-                        </a>
+                <!-- Sección de Servicios -->
+                <div class="services-section p-5 bg-light">
+                    <div class="row">
+                        <div class="col-12">
+                            <h3 class="section-title mb-4">Servicios Profesionales</h3>
+                        </div>
                     </div>
-                    <div class="contact-item">
-                        <a href="mailto:proyectosweb.lym@gmail.com" class="email-link">
-                            <div class="contact-icon email-icon">
-                                <img src="img/logo gmail.png" alt="Gmail" class="gmail-logo">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-3">
+                            <div class="service-card card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center p-4">
+                                    <div class="service-icon-wrapper mb-3">
+                                        <span class="service-icon display-4">🌐</span>
+                                    </div>
+                                    <h5 class="card-title fw-bold">Páginas Web</h5>
+                                    <p class="card-text text-muted">Sitios web responsive y modernos</p>
+                                </div>
                             </div>
-                            <div class="contact-info">
-                                <strong>Email</strong>
-                                <span>proyectosweb.lym@gmail.com</span>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="service-card card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center p-4">
+                                    <div class="service-icon-wrapper mb-3">
+                                        <span class="service-icon display-4">📱</span>
+                                    </div>
+                                    <h5 class="card-title fw-bold">Menús Digitales</h5>
+                                    <p class="card-text text-muted">Soluciones QR para restaurantes</p>
+                                </div>
                             </div>
-                        </a>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="service-card card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center p-4">
+                                    <div class="service-icon-wrapper mb-3">
+                                        <span class="service-icon display-4">🔧</span>
+                                    </div>
+                                    <h5 class="card-title fw-bold">Mantenimiento</h5>
+                                    <p class="card-text text-muted">Soporte técnico y actualizaciones</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3">
+                            <div class="service-card card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center p-4">
+                                    <div class="service-icon-wrapper mb-3">
+                                        <span class="service-icon display-4">🎨</span>
+                                    </div>
+                                    <h5 class="card-title fw-bold">Diseño Web</h5>
+                                    <p class="card-text text-muted">Interfaces atractivas y funcionales</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Pie de Página -->
-            <div class="footer">
-                <p>&copy; 2025 Luis Bahamondes. Todos los derechos reservados.</p>
+                <!-- Sección de Ideas -->
+                <div class="ideas-section p-5 bg-primary bg-opacity-10">
+                    <div class="row">
+                        <div class="col-12">
+                            <h3 class="section-title mb-4">
+                                <span class="text-primary">💡</span> Proyectos Destacados
+                            </h3>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <!-- Proyecto 1: Carrito de Compras -->
+                        <div class="col-lg-6">
+                            <div class="idea-card card border-0 shadow-lg h-100 hover-lift">
+                                <div class="card-body p-4 text-center">
+                                    <div class="idea-icon mb-3">
+                                        <span class="display-4">🛒</span>
+                                    </div>
+                                    <h6 class="card-title fw-bold mb-3">Carrito de Compras</h6>
+                                    <p class="card-text text-muted mb-4 small">
+                                        E-commerce completo desarrollado con JavaScript vanilla y diseño responsivo
+                                    </p>
+                                    <a href="https://proyectosweblym.github.io/Carrito-la-Bendicion/"
+                                       target="_blank"
+                                       class="btn btn-primary btn-sm px-3 py-2 fw-semibold">
+                                        <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>
+                                        Ver Proyecto
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Proyecto 2: AlexsBarber -->
+                        <div class="col-lg-6">
+                            <div class="idea-card card border-0 shadow-lg h-100 hover-lift">
+                                <div class="card-body p-4 text-center">
+                                    <div class="idea-icon mb-3">
+                                        <span class="display-4">💇‍♂️</span>
+                                    </div>
+                                    <h6 class="card-title fw-bold mb-3">AlexsBarber</h6>
+                                    <p class="card-text text-muted mb-4 small">
+                                        Sitio web profesional para barbería con diseño moderno y sistema de reservas
+                                    </p>
+                                    <a href="https://proyectosweblym.github.io/AlexsBarber/"
+                                       target="_blank"
+                                       class="btn btn-primary btn-sm px-3 py-2 fw-semibold">
+                                        <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>
+                                        Ver Proyecto
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contenedor para proyectos futuros -->
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="ideas-container text-center">
+                                <p class="text-muted mb-0">
+                                    <small>¿Tienes un proyecto en mente? <strong>¡Hablemos!</strong></small>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección de Contacto -->
+                <div class="contact-section p-5">
+                    <div class="row">
+                        <div class="col-12">
+                            <h3 class="section-title mb-4">Contacto</h3>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <a href="https://wa.me/56926257862" target="_blank" class="text-decoration-none">
+                                <div class="contact-card card h-100 border-0 shadow-sm">
+                                    <div class="card-body d-flex align-items-center p-4">
+                                        <div class="contact-icon-wrapper me-4">
+                                            <img src="img/logo watsap.png" alt="WhatsApp" class="contact-icon-img">
+                                        </div>
+                                        <div class="contact-info">
+                                            <strong class="d-block text-primary mb-1">WhatsApp</strong>
+                                            <span class="text-muted">+56 9 26257862</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-md-6">
+                            <a href="mailto:proyectosweb.lym@gmail.com" class="text-decoration-none">
+                                <div class="contact-card card h-100 border-0 shadow-sm">
+                                    <div class="card-body d-flex align-items-center p-4">
+                                        <div class="contact-icon-wrapper me-4">
+                                            <img src="img/logo gmail.png" alt="Gmail" class="contact-icon-img">
+                                        </div>
+                                        <div class="contact-info">
+                                            <strong class="d-block text-primary mb-1">Email</strong>
+                                            <span class="text-muted">proyectosweb.lym@gmail.com</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pie de Página -->
+                <div class="footer-section bg-dark text-white text-center py-4 px-4">
+                    <p class="mb-0">&copy; 2025 Luis Bahamondes. Todos los derechos reservados.</p>
+                </div>
             </div>
         </div>
     </div>
 
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
     <script src="script.js"></script>
 </body>
 </html>
+
